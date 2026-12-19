@@ -13,7 +13,7 @@ class MainActivity : Activity() {
             setPadding(48, 64, 48, 48)
         }
         content.addView(TextView(this).apply {
-            text = "Baybay Basket"
+            text = "Bay-Buy"
             textSize = 28f
         })
         content.addView(TextView(this).apply {

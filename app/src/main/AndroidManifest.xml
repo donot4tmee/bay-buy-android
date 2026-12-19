@@ -2,7 +2,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:label="Baybay Basket"
+        android:label="Bay-Buy"
         android:theme="@style/Theme.BaybayBasket">
         <activity
             android:name=".MainActivity"

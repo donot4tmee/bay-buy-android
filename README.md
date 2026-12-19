@@ -1,6 +1,6 @@
-# Baybay Basket Android
+# Bay-Buy Android
 
-This is the Kotlin Android foundation for Baybay Basket. It contains the
+This is the Kotlin Android foundation for Bay-Buy. It contains the
 initial activity, marketplace models, an API boundary, and an offline-store
 boundary for UUID-based dirty-row synchronization.
 
